@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio & Resume</title>
+    <meta name="description"
+        content="Professional portfolio of John Doe - Web Developer, Designer, and Tech Enthusiast.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">JD<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#admin">Admin</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section">
+        <div class="hero-content">
+            <h2 class="reveal">Hello, I'm</h2>
+            <h1 class="reveal delay-1">SHAFNA K N</h1>
+            <p class="reveal delay-2">WEB DEVELOPER AND UI DESIGNER.</p>
+            <div class="hero-btns reveal delay-3">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Let's Talk</a>
+            </div>
+        </div>
+        <div class="hero-image reveal">
+            <div class="blob"></div>
+            <img src="C:\Users\shafn\Desktop\project\project 1\IMG-20250315-WA0038.jpg" alt="SHAFNA K N"
+                id="profile-img">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Discovery</span>
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I am a passionate FRESHER developer ALONG pursuing btech degree in computer science and
+                        engineering.</p>
+                    <div class="skills-grid">
+                        <div class="skill-item"><i class="fab fa-html5"></i> HTML5</div>
+                        <div class="skill-item"><i class="fab fa-css3-alt"></i> CSS3</div>
+                        <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+                        <div class="skill-item"><i class="fab fa-react"></i> React</div>
+                        <div class="skill-item"><i class="fab fa-node-js"></i> Node.js</div>
+                        <div class="skill-item"><i class="fas fa-database"></i> MongoDB</div>
+                    </div>
+                </div>
+                <div class="about-stats">
+
+                    <div class="stat-card">
+                        <h3>2+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Portfolio</span>
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="C:\Users\shafn\Desktop\project\project 1\assets\images\Screenshot 2026-02-25 193252.png"
+                            alt="Project 1">
+                    </div>
+                    <div class="project-info">
+                        <h3>Useless project-REVERSE CALENDER</h3>
+                        <p>Project Description
+                            The Reverse Calendar is a quirky, Halloween-themed web app where you can only view and
+                            interact with past and present dates — future dates trigger sarcastic pop-ups with spooky
+                            images and sounds. Featuring creepy fonts, eerie background music, and playful messages, it
+                            turns a simple calendar into an amusing, time-twisting experience. It’s a fun blend of
+                            humor, design, and interactivity perfect for seasonal or novelty web projects.
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JAVASCRIPT</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Get In Touch</span>
+                <h2>Contact Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>shafnakn5@gmail.com</p>
+                            <h4>github</h4>
+                            <p>https://github.com/shafnakn</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>THRISSUR ,KERALA</p>
+                        </div>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message <i
+                            class="fas fa-paper-plane"></i></button>
+                    <div id="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Section -->
+    <section id="admin" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Restricted</span>
+                <h2>Admin Dashboard</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div id="admin-login-container" class="admin-box">
+                <form id="admin-login-form">
+                    <h3>Login to View Responses</h3>
+                    <div class="form-group">
+                        <input type="text" id="admin-username" placeholder="Username (admin)" required>
+                    </div>
+                    <div class="form-group password-group">
+                        <input type="password" id="admin-password" placeholder="Password (admin123)" required>
+                        <button type="button" id="toggle-password"><i class="fas fa-eye"></i></button>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                    <p id="login-error" class="error-msg"></p>
+                </form>
+            </div>
+
+            <div id="admin-dashboard" class="admin-box hidden">
+                <div class="dashboard-header">
+                    <h3>User Responses</h3>
+                    <button id="logout-btn" class="btn btn-outline btn-sm">Logout</button>
+                </div>
+                <div id="responses-list" class="responses-list">
+                    <!-- Responses will be injected here -->
+                    <p class="no-data">No responses yet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SHAFNA K N. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
